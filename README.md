@@ -4,7 +4,7 @@
 
 I'm a full-stack developer building web, mobile, and backend applications. On the academic side, I focus on computer vision, alongside broader interests in low-level systems and classical computer architectures.
 
-[Portfolio](https://fabriciodias.vercel.app/) · [LinkedIn](https://linkedin.com/in/fabricio-araujo94) · [Repositories](https://github.com/fabricio-araujo94?tab=repositories)
+[Portfolio](https://fabriciodias.vercel.app/) · [LinkedIn](https://linkedin.com/in/fabricioaraujo94) · [Repositories](https://github.com/fabricio-araujo94?tab=repositories)
 
 ## Selected Work
 
